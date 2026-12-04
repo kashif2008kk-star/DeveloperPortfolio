@@ -1,0 +1,53 @@
+{
+    "profile": {
+        "name": "Kashif Khan",
+        "login": "kashif2008kk-star",
+        "bio": "\u2022 B.Tech CSE Student | K.R. Mangalam University | Python | Linux | Git",
+        "public_repos": 9,
+        "followers": 0,
+        "following": 0,
+        "profile_url": "https://github.com/kashif2008kk-star"
+    },
+    "top_5_recent_repos": [
+        {
+            "name": "DeveloperPortfolio",
+            "description": null,
+            "language": null,
+            "stars": 0,
+            "updated_at": "2026-12-04T04:02:22Z",
+            "url": "https://github.com/kashif2008kk-star/DeveloperPortfolio"
+        },
+        {
+            "name": "Resume",
+            "description": "My Resume",
+            "language": null,
+            "stars": 0,
+            "updated_at": "2026-12-04T03:46:49Z",
+            "url": "https://github.com/kashif2008kk-star/Resume"
+        },
+        {
+            "name": "ATM-Simulation-Project",
+            "description": "ATM simulation using python.",
+            "language": "Python",
+            "stars": 0,
+            "updated_at": "2026-11-29T09:18:56Z",
+            "url": "https://github.com/kashif2008kk-star/ATM-Simulation-Project"
+        },
+        {
+            "name": "Web-Dev-Assignment-4",
+            "description": "An interactive JavaScript console quiz.",
+            "language": "JavaScript",
+            "stars": 0,
+            "updated_at": "2026-11-26T05:40:21Z",
+            "url": "https://github.com/kashif2008kk-star/Web-Dev-Assignment-4"
+        },
+        {
+            "name": "cse103-lab-LAB3",
+            "description": "\u2022 Lab work for LAB 3 \u2014 GitHub Collaboration & API Interaction",
+            "language": "Python",
+            "stars": 0,
+            "updated_at": "2026-11-20T04:52:43Z",
+            "url": "https://github.com/kashif2008kk-star/cse103-lab-LAB3"
+        }
+    ]
+}
