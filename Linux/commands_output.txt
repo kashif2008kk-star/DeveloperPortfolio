@@ -1,0 +1,46 @@
+total 96
+drwxr-x--- 19 kashif-khan kashif-khan 4096 Dec  4 09:42 .
+drwxr-xr-x  3 root        root        4096 Oct 28 16:48 ..
+-rw-------  1 kashif-khan kashif-khan 7396 Oct 30 09:47 .bash_history
+-rw-r--r--  1 kashif-khan kashif-khan  220 Feb 13  2026 .bash_logout
+-rw-r--r--  1 kashif-khan kashif-khan 3771 Feb 13  2026 .bashrc
+drwx------ 12 kashif-khan kashif-khan 4096 Oct 29 12:27 .cache
+drwx------ 15 kashif-khan kashif-khan 4096 Oct 29 18:42 .config
+drwx------  4 kashif-khan kashif-khan 4096 Oct 28 16:57 .local
+-rw-r--r--  1 kashif-khan kashif-khan  807 Feb 13  2026 .profile
+drwx------  2 kashif-khan kashif-khan 4096 Oct 28 16:57 .ssh
+drwxr-xr-x  2 kashif-khan kashif-khan 4096 Oct 28 16:57 Desktop
+drwxrwxr-x  8 kashif-khan kashif-khan 4096 Dec  4 09:46 DeveloperPortfolio
+drwxr-xr-x  2 kashif-khan kashif-khan 4096 Oct 28 16:57 Documents
+drwxr-xr-x  7 kashif-khan kashif-khan 4096 Oct 29 19:25 Downloads
+drwxr-xr-x  2 kashif-khan kashif-khan 4096 Oct 28 16:57 Music
+drwxr-xr-x  3 kashif-khan kashif-khan 4096 Oct 29 12:32 Pictures
+drwxr-xr-x  2 kashif-khan kashif-khan 4096 Oct 28 16:57 Public
+drwxr-xr-x  2 kashif-khan kashif-khan 4096 Oct 28 16:57 Templates
+drwxr-xr-x  2 kashif-khan kashif-khan 4096 Oct 28 16:57 Videos
+drwxrwxr-x  3 kashif-khan kashif-khan 4096 Oct 29 12:24 cse103_Lab
+drwxrwxr-x  2 kashif-khan kashif-khan 4096 Oct 29 19:25 cse103_backups
+drwxrwxr-x  3 kashif-khan kashif-khan 4096 Oct 29 19:10 cse103_lab
+drwx------  5 kashif-khan kashif-khan 4096 Nov 12 12:00 snap
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.4  25628 16832 ?        Ss   09:17   0:01 /usr/lib/systemd/systemd --switched-root --system --deserialize=57 splash
+root           2  0.0  0.0      0     0 ?        S    09:17   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    09:17   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   09:17   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   09:17   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   09:17   0:00 [kworker/R-kvfree_rcu_reclaim]
+root           7  0.0  0.0      0     0 ?        I<   09:17   0:00 [kworker/R-slub_flushwq]
+root           8  0.0  0.0      0     0 ?        I<   09:17   0:00 [kworker/R-netns]
+root           9  0.0  0.0      0     0 ?        I    09:17   0:00 [kworker/0:0-events]
+Filesystem      Size  Used Avail Use% Mounted on
+tmpfs           671M  2.3M  668M   1% /run
+/dev/sda2        59G   11G   45G  20% /
+tmpfs           1.7G     0  1.7G   0% /dev/shm
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G  8.0K  1.7G   1% /tmp
+tmpfs           336M   88K  335M   1% /run/user/1000
+/dev/sr0        6.1G  6.1G     0 100% /run/media/kashif-khan/Ubuntu 26.04.1 LTS amd64
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       1.3Gi       262Mi        19Mi       1.9Gi       1.9Gi
+Swap:          3.8Gi          0B       3.8Gi
