@@ -1,0 +1,19 @@
+==========================================
+        SYSTEM INFORMATION REPORT         
+==========================================
+Name        : Kashif Khan
+Roll Number : 2601010298
+Date        : Fri Dec  4 10:15:02 AM IST 2026
+------------------------------------------
+CPU Model   : 13th Gen Intel(R) Core(TM) i5-13450HX
+CPU Cores   : 2
+Memory      : Total = 3.3Gi | Used = 1.4Gi
+------------------------------------------
+Top 3 Processes by CPU Usage:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+kashif-+    5134  300  0.1  12504  4844 pts/0    R+   10:15   0:00 ps aux --sort=-%cpu
+kashif-+    2937  1.1  7.9 3846680 271656 ?      Ssl  09:28   0:31 /usr/bin/gnome-shell --mode=ubuntu
+kashif-+    3820  0.4  6.8 1623820 235864 ?      Sl   09:28   0:11 ptyxis --new-window
+------------------------------------------
+Report generated successfully.
+==========================================
